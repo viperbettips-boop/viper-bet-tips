@@ -1,0 +1,1106 @@
+{
+  "meta": {
+    "title": "VIPER BET TIPS | エリート予想＆限定ボーナス",
+    "description": "世界最高のブックメーカーに即アクセス。大陸別に整理された積極的なボーナスとトップクラスのオッズ。"
+  },
+  "header": {
+    "liveBadge": "現在アクティブな予想"
+  },
+  "hero": {
+    "titleA": "世界最大級の",
+    "titleB": "ベッティングプラットフォームで賭けよう",
+    "subtitle": "最高のオッズ、積極的なボーナス、大陸別に整理されたトッププラットフォームに即アクセス。"
+  },
+  "filterLabels": {
+    "category": "ゲームカテゴリー",
+    "country": "国"
+  },
+  "categoryFilters": {
+    "all": "🎮 すべてのカテゴリー",
+    "sports": "⚽ スポーツ",
+    "live": "🔴 ライブ",
+    "casino": "🎰 カジノ",
+    "liveCasino": "🎥 ライブカジノ",
+    "slots": "🍒 スロット",
+    "poker": "♠️ ポーカー",
+    "bingo": "🔢 ビンゴ",
+    "esports": "👾 eスポーツ",
+    "virtualSports": "🕹️ バーチャルスポーツ",
+    "fantasySports": "🏈 ファンタジースポーツ",
+    "horseRacing": "🐎 競馬",
+    "crashGames": "🚀 クラッシュゲーム",
+    "scratchCards": "🎫 スクラッチカード"
+  },
+  "categories": {
+    "sports": "スポーツ",
+    "live": "ライブ",
+    "casino": "カジノ",
+    "liveCasino": "ライブカジノ",
+    "slots": "スロット",
+    "poker": "ポーカー",
+    "bingo": "ビンゴ",
+    "esports": "eスポーツ",
+    "virtualSports": "バーチャルスポーツ",
+    "fantasySports": "ファンタジースポーツ",
+    "horseRacing": "競馬",
+    "crashGames": "クラッシュゲーム",
+    "scratchCards": "スクラッチカード"
+  },
+  "common": {
+    "cta": "ボーナスを獲得",
+    "noResults": "これらのフィルターに該当するブックメーカーが見つかりません。",
+    "comingSoon": "新しいブックメーカーを近日追加予定です。またお越しください。",
+    "linkSoon": "リンクは近日公開"
+  },
+  "bookmakers": {
+    "betplay": {
+      "name": "Betplay",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "wplay": {
+      "name": "Wplay",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "rushbet": {
+      "name": "Rushbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "codere": {
+      "name": "Codere",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betsson": {
+      "name": "Betsson",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betano": {
+      "name": "Betano",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "bplay": {
+      "name": "Bplay",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "stake": {
+      "name": "Stake",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "apuestatotal": {
+      "name": "Apuesta Total",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "inkabet": {
+      "name": "Inkabet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "doradobet": {
+      "name": "Doradobet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betcris": {
+      "name": "Betcris",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "bet365": {
+      "name": "Bet365",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "fanatics": {
+      "name": "Fanatics Sportsbook",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ"
+      ]
+    },
+    "betrivers": {
+      "name": "BetRivers",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "hardrockbet": {
+      "name": "Hard Rock Bet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "caesars": {
+      "name": "Caesars Sportsbook",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "ballybet": {
+      "name": "Bally Bet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "888sport": {
+      "name": "888sport",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "betway": {
+      "name": "Betway",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "leovegas": {
+      "name": "LeoVegas",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "sportsinteraction": {
+      "name": "Sports Interaction",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "winpot": {
+      "name": "Winpot",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "カジノ",
+        "スロット",
+        "ライブカジノ"
+      ]
+    },
+    "draftkings": {
+      "name": "DraftKings",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ファンタジースポーツ"
+      ]
+    },
+    "fanduel": {
+      "name": "FanDuel",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ファンタジースポーツ"
+      ]
+    },
+    "betmgm": {
+      "name": "BetMGM",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "thescorebet": {
+      "name": "theScore Bet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "pointsbet": {
+      "name": "PointsBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "bet99": {
+      "name": "Bet99",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "powerplay": {
+      "name": "PowerPlay",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "caliente": {
+      "name": "Caliente",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "williamhill": {
+      "name": "William Hill",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "ladbrokes": {
+      "name": "Ladbrokes",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ビンゴ"
+      ]
+    },
+    "coral": {
+      "name": "Coral",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ビンゴ"
+      ]
+    },
+    "paddypower": {
+      "name": "Paddy Power",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "betfred": {
+      "name": "Betfred",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betvictor": {
+      "name": "BetVictor",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "skybet": {
+      "name": "Sky Bet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "unibet": {
+      "name": "Unibet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "bwin": {
+      "name": "Bwin",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "tipico": {
+      "name": "Tipico",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "interwetten": {
+      "name": "Interwetten",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "admiral": {
+      "name": "Admiral",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betclic": {
+      "name": "Betclic",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "placard": {
+      "name": "Placard",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ"
+      ]
+    },
+    "solverde": {
+      "name": "Solverde",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "casinoportugal": {
+      "name": "Casino Portugal",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "カジノ",
+        "スロット",
+        "ライブカジノ"
+      ]
+    },
+    "winamax": {
+      "name": "Winamax",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "ポーカー"
+      ]
+    },
+    "zebet": {
+      "name": "ZEbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "pmu": {
+      "name": "PMU",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "競馬",
+        "ポーカー"
+      ]
+    },
+    "betsafe": {
+      "name": "Betsafe",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "kindred": {
+      "name": "Kindred",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "stoiximan": {
+      "name": "Stoiximan",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "novibet": {
+      "name": "Novibet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "fortuna": {
+      "name": "Fortuna",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "sts": {
+      "name": "STS",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "superbet": {
+      "name": "Superbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "boylesports": {
+      "name": "BoyleSports",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "betfair": {
+      "name": "Betfair",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "ポーカー"
+      ]
+    },
+    "tab": {
+      "name": "TAB",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "neds": {
+      "name": "Neds",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "bluebet": {
+      "name": "BlueBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "palmerbet": {
+      "name": "Palmerbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "betr": {
+      "name": "Betr",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ"
+      ]
+    },
+    "dabble": {
+      "name": "Dabble",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ファンタジースポーツ"
+      ]
+    },
+    "topsport": {
+      "name": "TopSport",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "betright": {
+      "name": "BetRight",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬"
+      ]
+    },
+    "bet9ja": {
+      "name": "Bet9ja",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "sportybet": {
+      "name": "SportyBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "betking": {
+      "name": "BetKing",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "nairabet": {
+      "name": "NairaBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "xbet1": {
+      "name": "1xBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット",
+        "eスポーツ"
+      ]
+    },
+    "msport": {
+      "name": "MSport",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "betika": {
+      "name": "Betika",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "sportpesa": {
+      "name": "SportPesa",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "odibets": {
+      "name": "Odibets",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "mozzartbet": {
+      "name": "Mozzartbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "hollywoodbets": {
+      "name": "Hollywoodbets",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "競馬",
+        "カジノ"
+      ]
+    },
+    "supabets": {
+      "name": "Supabets",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "sunbet": {
+      "name": "Sunbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "easybet": {
+      "name": "Easybet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "sportingbet": {
+      "name": "Sportingbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "betpawa": {
+      "name": "Betpawa",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "premierbet": {
+      "name": "Premier Bet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "betnacional": {
+      "name": "Betnacional",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット",
+        "クラッシュゲーム"
+      ]
+    },
+    "blaze": {
+      "name": "Blaze",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "カジノ",
+        "スロット",
+        "クラッシュゲーム",
+        "ライブカジノ"
+      ]
+    },
+    "pixbet": {
+      "name": "Pixbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "kto": {
+      "name": "KTO",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット"
+      ]
+    },
+    "estrelabet": {
+      "name": "EstrelaBet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ",
+        "スロット",
+        "クラッシュゲーム"
+      ]
+    },
+    "betboom": {
+      "name": "Betboom",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "hiperbet": {
+      "name": "Hiperbet",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "lottoland": {
+      "name": "Lottoland",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "matchbook": {
+      "name": "Matchbook",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "sorteonline": {
+      "name": "SorteOnline",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    },
+    "vupi": {
+      "name": "Vupi",
+      "bonusTitle": "ウェルカムボーナス",
+      "bonusAmount": "条件はサイトでご確認ください",
+      "features": [
+        "スポーツ",
+        "ライブ",
+        "カジノ"
+      ]
+    }
+  },
+  "footer": {
+    "warningPhrases": [
+      "ギャンブルは依存症を引き起こす可能性があります。責任を持ってプレイしてください。"
+    ],
+    "disclaimer": "18歳以上限定。表示されているボーナスは各プラットフォームの利用規約に従います。",
+    "copyright": "© {year} VIPER BET TIPS - 無断複写・転載を禁じます。ハイパフォーマンス・アフィリエイト・ランディングページ。"
+  },
+  "tabs": {
+    "all": "🌎 すべてのベット",
+    "southAmerica": "🌎 南米のベット",
+    "centralAmerica": "🌎 中米のベット",
+    "northAmerica": "🌎 北米のベット",
+    "europe": "🌍 ヨーロッパのベット",
+    "oceania": "🌏 オセアニアのベット",
+    "africa": "🌍 アフリカのベット"
+  },
+  "countries": {
+    "CO": "🇨🇴 コロンビア",
+    "AR": "🇦🇷 アルゼンチン",
+    "PE": "🇵🇪 ペルー",
+    "allCountries": "すべての国",
+    "PA": "🇵🇦 パナマ",
+    "US": "🇺🇸 アメリカ",
+    "CA": "🇨🇦 カナダ",
+    "MX": "🇲🇽 メキシコ",
+    "GB": "🇬🇧 イギリス",
+    "DE": "🇩🇪 ドイツ",
+    "PT": "🇵🇹 ポルトガル",
+    "FR": "🇫🇷 フランス",
+    "SE": "🇸🇪 スウェーデン",
+    "DK": "🇩🇰 デンマーク",
+    "GR": "🇬🇷 ギリシャ",
+    "PL": "🇵🇱 ポーランド",
+    "IE": "🇮🇪 アイルランド",
+    "AU": "🇦🇺 オーストラリア",
+    "NZ": "🇳🇿 ニュージーランド",
+    "NG": "🇳🇬 ナイジェリア",
+    "KE": "🇰🇪 ケニア",
+    "ZA": "🇿🇦 南アフリカ",
+    "GH": "🇬🇭 ガーナ",
+    "TZ": "🇹🇿 タンザニア",
+    "UG": "🇺🇬 ウガンダ",
+    "ZM": "🇿🇲 ザンビア",
+    "BR": "🇧🇷 ブラジルのベット"
+  }
+}

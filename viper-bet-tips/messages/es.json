@@ -1,0 +1,1106 @@
+{
+  "meta": {
+    "title": "VIPER BET TIPS | Pronósticos Elite y Bonos Exclusivos",
+    "description": "Acceso inmediato a las mejores casas de apuestas del mundo, con bonos agresivos y cuotas líderes organizadas por continente."
+  },
+  "header": {
+    "liveBadge": "PRONÓSTICOS ACTIVOS AHORA"
+  },
+  "hero": {
+    "titleA": "Apuesta con las",
+    "titleB": "Mayores Plataformas de Apuestas del Mundo",
+    "subtitle": "Acceso inmediato a las mejores cuotas, bonos agresivos y plataformas líderes organizadas por continente."
+  },
+  "filterLabels": {
+    "category": "Categoría de Juego",
+    "country": "País"
+  },
+  "categoryFilters": {
+    "all": "🎮 Todas las Categorías",
+    "sports": "⚽ Deportes",
+    "live": "🔴 En Vivo",
+    "casino": "🎰 Casino",
+    "liveCasino": "🎥 Casino en Vivo",
+    "slots": "🍒 Tragamonedas",
+    "poker": "♠️ Póker",
+    "bingo": "🔢 Bingo",
+    "esports": "👾 Esports",
+    "virtualSports": "🕹️ Deportes Virtuales",
+    "fantasySports": "🏈 Fantasy Sports",
+    "horseRacing": "🐎 Carreras de Caballos",
+    "crashGames": "🚀 Juegos Crash",
+    "scratchCards": "🎫 Raspaditas"
+  },
+  "categories": {
+    "sports": "Deportes",
+    "live": "En Vivo",
+    "casino": "Casino",
+    "liveCasino": "Casino en Vivo",
+    "slots": "Tragamonedas",
+    "poker": "Póker",
+    "bingo": "Bingo",
+    "esports": "Esports",
+    "virtualSports": "Deportes Virtuales",
+    "fantasySports": "Fantasy Sports",
+    "horseRacing": "Carreras de Caballos",
+    "crashGames": "Juegos Crash",
+    "scratchCards": "Raspaditas"
+  },
+  "common": {
+    "cta": "Reclamar Bono",
+    "noResults": "No se encontraron casas de apuestas para estos filtros.",
+    "comingSoon": "Pronto habrá nuevas casas de apuestas. ¡Vuelve pronto!",
+    "linkSoon": "Enlace próximamente"
+  },
+  "bookmakers": {
+    "betplay": {
+      "name": "Betplay",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "wplay": {
+      "name": "Wplay",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "rushbet": {
+      "name": "Rushbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "codere": {
+      "name": "Codere",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betsson": {
+      "name": "Betsson",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betano": {
+      "name": "Betano",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "bplay": {
+      "name": "Bplay",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "stake": {
+      "name": "Stake",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "apuestatotal": {
+      "name": "Apuesta Total",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "inkabet": {
+      "name": "Inkabet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "doradobet": {
+      "name": "Doradobet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betcris": {
+      "name": "Betcris",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "bet365": {
+      "name": "Bet365",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "fanatics": {
+      "name": "Fanatics Sportsbook",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo"
+      ]
+    },
+    "betrivers": {
+      "name": "BetRivers",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "hardrockbet": {
+      "name": "Hard Rock Bet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "caesars": {
+      "name": "Caesars Sportsbook",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "ballybet": {
+      "name": "Bally Bet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "888sport": {
+      "name": "888sport",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "betway": {
+      "name": "Betway",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "leovegas": {
+      "name": "LeoVegas",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "sportsinteraction": {
+      "name": "Sports Interaction",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "winpot": {
+      "name": "Winpot",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Casino",
+        "Tragamonedas",
+        "Casino en Vivo"
+      ]
+    },
+    "draftkings": {
+      "name": "DraftKings",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Fantasy Sports"
+      ]
+    },
+    "fanduel": {
+      "name": "FanDuel",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Fantasy Sports"
+      ]
+    },
+    "betmgm": {
+      "name": "BetMGM",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "thescorebet": {
+      "name": "theScore Bet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "pointsbet": {
+      "name": "PointsBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "bet99": {
+      "name": "Bet99",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "powerplay": {
+      "name": "PowerPlay",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "caliente": {
+      "name": "Caliente",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "williamhill": {
+      "name": "William Hill",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "ladbrokes": {
+      "name": "Ladbrokes",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Bingo"
+      ]
+    },
+    "coral": {
+      "name": "Coral",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Bingo"
+      ]
+    },
+    "paddypower": {
+      "name": "Paddy Power",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "betfred": {
+      "name": "Betfred",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betvictor": {
+      "name": "BetVictor",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "skybet": {
+      "name": "Sky Bet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "unibet": {
+      "name": "Unibet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "bwin": {
+      "name": "Bwin",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "tipico": {
+      "name": "Tipico",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "interwetten": {
+      "name": "Interwetten",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "admiral": {
+      "name": "Admiral",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betclic": {
+      "name": "Betclic",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "placard": {
+      "name": "Placard",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo"
+      ]
+    },
+    "solverde": {
+      "name": "Solverde",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "casinoportugal": {
+      "name": "Casino Portugal",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Casino",
+        "Tragamonedas",
+        "Casino en Vivo"
+      ]
+    },
+    "winamax": {
+      "name": "Winamax",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Póker"
+      ]
+    },
+    "zebet": {
+      "name": "ZEbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "pmu": {
+      "name": "PMU",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "Carreras de Caballos",
+        "Póker"
+      ]
+    },
+    "betsafe": {
+      "name": "Betsafe",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "kindred": {
+      "name": "Kindred",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "stoiximan": {
+      "name": "Stoiximan",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "novibet": {
+      "name": "Novibet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "fortuna": {
+      "name": "Fortuna",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "sts": {
+      "name": "STS",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "superbet": {
+      "name": "Superbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "boylesports": {
+      "name": "BoyleSports",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "betfair": {
+      "name": "Betfair",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Póker"
+      ]
+    },
+    "tab": {
+      "name": "TAB",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "neds": {
+      "name": "Neds",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "bluebet": {
+      "name": "BlueBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "palmerbet": {
+      "name": "Palmerbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "betr": {
+      "name": "Betr",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo"
+      ]
+    },
+    "dabble": {
+      "name": "Dabble",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "Fantasy Sports"
+      ]
+    },
+    "topsport": {
+      "name": "TopSport",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "betright": {
+      "name": "BetRight",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos"
+      ]
+    },
+    "bet9ja": {
+      "name": "Bet9ja",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "sportybet": {
+      "name": "SportyBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "betking": {
+      "name": "BetKing",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "nairabet": {
+      "name": "NairaBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "xbet1": {
+      "name": "1xBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas",
+        "Esports"
+      ]
+    },
+    "msport": {
+      "name": "MSport",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "betika": {
+      "name": "Betika",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "sportpesa": {
+      "name": "SportPesa",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "odibets": {
+      "name": "Odibets",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "mozzartbet": {
+      "name": "Mozzartbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "hollywoodbets": {
+      "name": "Hollywoodbets",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Carreras de Caballos",
+        "Casino"
+      ]
+    },
+    "supabets": {
+      "name": "Supabets",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "sunbet": {
+      "name": "Sunbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "easybet": {
+      "name": "Easybet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "sportingbet": {
+      "name": "Sportingbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "betpawa": {
+      "name": "Betpawa",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "premierbet": {
+      "name": "Premier Bet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "betnacional": {
+      "name": "Betnacional",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas",
+        "Juegos Crash"
+      ]
+    },
+    "blaze": {
+      "name": "Blaze",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Casino",
+        "Tragamonedas",
+        "Juegos Crash",
+        "Casino en Vivo"
+      ]
+    },
+    "pixbet": {
+      "name": "Pixbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "kto": {
+      "name": "KTO",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas"
+      ]
+    },
+    "estrelabet": {
+      "name": "EstrelaBet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino",
+        "Tragamonedas",
+        "Juegos Crash"
+      ]
+    },
+    "betboom": {
+      "name": "Betboom",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "hiperbet": {
+      "name": "Hiperbet",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "lottoland": {
+      "name": "Lottoland",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "matchbook": {
+      "name": "Matchbook",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "sorteonline": {
+      "name": "SorteOnline",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    },
+    "vupi": {
+      "name": "Vupi",
+      "bonusTitle": "Bono de bienvenida",
+      "bonusAmount": "Consulta las condiciones en el sitio",
+      "features": [
+        "Deportes",
+        "En Vivo",
+        "Casino"
+      ]
+    }
+  },
+  "footer": {
+    "warningPhrases": [
+      "El juego puede ser adictivo. Juega con responsabilidad."
+    ],
+    "disclaimer": "Solo para mayores de 18 años (+18). Los bonos presentados están sujetos a los Términos y Condiciones (T&C) de sus respectivas plataformas.",
+    "copyright": "© {year} VIPER BET TIPS - Todos los derechos reservados. Landing Page de Afiliados de Alto Rendimiento."
+  },
+  "tabs": {
+    "all": "🌎 Todas las Apuestas",
+    "southAmerica": "🌎 Apuestas Sudamérica",
+    "centralAmerica": "🌎 Apuestas Centroamérica",
+    "northAmerica": "🌎 Apuestas Norteamérica",
+    "europe": "🌍 Apuestas Europa",
+    "oceania": "🌏 Apuestas Oceanía",
+    "africa": "🌍 Apuestas África"
+  },
+  "countries": {
+    "CO": "🇨🇴 Colombia",
+    "AR": "🇦🇷 Argentina",
+    "PE": "🇵🇪 Perú",
+    "allCountries": "Todos los países",
+    "PA": "🇵🇦 Panamá",
+    "US": "🇺🇸 Estados Unidos",
+    "CA": "🇨🇦 Canadá",
+    "MX": "🇲🇽 México",
+    "GB": "🇬🇧 Reino Unido",
+    "DE": "🇩🇪 Alemania",
+    "PT": "🇵🇹 Portugal",
+    "FR": "🇫🇷 Francia",
+    "SE": "🇸🇪 Suecia",
+    "DK": "🇩🇰 Dinamarca",
+    "GR": "🇬🇷 Grecia",
+    "PL": "🇵🇱 Polonia",
+    "IE": "🇮🇪 Irlanda",
+    "AU": "🇦🇺 Australia",
+    "NZ": "🇳🇿 Nueva Zelanda",
+    "NG": "🇳🇬 Nigeria",
+    "KE": "🇰🇪 Kenia",
+    "ZA": "🇿🇦 Sudáfrica",
+    "GH": "🇬🇭 Ghana",
+    "TZ": "🇹🇿 Tanzania",
+    "UG": "🇺🇬 Uganda",
+    "ZM": "🇿🇲 Zambia",
+    "BR": "🇧🇷 Apuestas Brasil"
+  }
+}
