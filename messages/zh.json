@@ -1,0 +1,1106 @@
+{
+  "meta": {
+    "title": "VIPER BET TIPS | 精英预测与专属奖金",
+    "description": "即时访问全球最佳博彩平台，按大洲整理的丰厚奖金与领先赔率。"
+  },
+  "header": {
+    "liveBadge": "当前实时预测"
+  },
+  "hero": {
+    "titleA": "畅玩",
+    "titleB": "全球最大的博彩平台",
+    "subtitle": "即时访问最优赔率、丰厚奖金以及按大洲整理的领先平台。"
+  },
+  "filterLabels": {
+    "category": "游戏类别",
+    "country": "国家"
+  },
+  "categoryFilters": {
+    "all": "🎮 所有类别",
+    "sports": "⚽ 体育",
+    "live": "🔴 滚球",
+    "casino": "🎰 赌场",
+    "liveCasino": "🎥 真人赌场",
+    "slots": "🍒 老虎机",
+    "poker": "♠️ 扑克",
+    "bingo": "🔢 宾果",
+    "esports": "👾 电子竞技",
+    "virtualSports": "🕹️ 虚拟体育",
+    "fantasySports": "🏈 梦幻体育",
+    "horseRacing": "🐎 赛马",
+    "crashGames": "🚀 崩盘游戏",
+    "scratchCards": "🎫 刮刮卡"
+  },
+  "categories": {
+    "sports": "体育",
+    "live": "滚球",
+    "casino": "赌场",
+    "liveCasino": "真人赌场",
+    "slots": "老虎机",
+    "poker": "扑克",
+    "bingo": "宾果",
+    "esports": "电子竞技",
+    "virtualSports": "虚拟体育",
+    "fantasySports": "梦幻体育",
+    "horseRacing": "赛马",
+    "crashGames": "崩盘游戏",
+    "scratchCards": "刮刮卡"
+  },
+  "common": {
+    "cta": "领取奖金",
+    "noResults": "未找到符合这些筛选条件的博彩平台。",
+    "comingSoon": "新的博彩平台即将上线，敬请期待！",
+    "linkSoon": "链接即将上线"
+  },
+  "bookmakers": {
+    "betplay": {
+      "name": "Betplay",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "wplay": {
+      "name": "Wplay",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "rushbet": {
+      "name": "Rushbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "codere": {
+      "name": "Codere",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betsson": {
+      "name": "Betsson",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betano": {
+      "name": "Betano",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "bplay": {
+      "name": "Bplay",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "stake": {
+      "name": "Stake",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "apuestatotal": {
+      "name": "Apuesta Total",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "inkabet": {
+      "name": "Inkabet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "doradobet": {
+      "name": "Doradobet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betcris": {
+      "name": "Betcris",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "bet365": {
+      "name": "Bet365",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "fanatics": {
+      "name": "Fanatics Sportsbook",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球"
+      ]
+    },
+    "betrivers": {
+      "name": "BetRivers",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "hardrockbet": {
+      "name": "Hard Rock Bet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "caesars": {
+      "name": "Caesars Sportsbook",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "ballybet": {
+      "name": "Bally Bet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "888sport": {
+      "name": "888sport",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "betway": {
+      "name": "Betway",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "leovegas": {
+      "name": "LeoVegas",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "sportsinteraction": {
+      "name": "Sports Interaction",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "winpot": {
+      "name": "Winpot",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "赌场",
+        "老虎机",
+        "真人赌场"
+      ]
+    },
+    "draftkings": {
+      "name": "DraftKings",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "梦幻体育"
+      ]
+    },
+    "fanduel": {
+      "name": "FanDuel",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "梦幻体育"
+      ]
+    },
+    "betmgm": {
+      "name": "BetMGM",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "thescorebet": {
+      "name": "theScore Bet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "pointsbet": {
+      "name": "PointsBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "bet99": {
+      "name": "Bet99",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "powerplay": {
+      "name": "PowerPlay",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "caliente": {
+      "name": "Caliente",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "williamhill": {
+      "name": "William Hill",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "ladbrokes": {
+      "name": "Ladbrokes",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "宾果"
+      ]
+    },
+    "coral": {
+      "name": "Coral",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "宾果"
+      ]
+    },
+    "paddypower": {
+      "name": "Paddy Power",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "betfred": {
+      "name": "Betfred",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betvictor": {
+      "name": "BetVictor",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "skybet": {
+      "name": "Sky Bet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "unibet": {
+      "name": "Unibet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "bwin": {
+      "name": "Bwin",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "tipico": {
+      "name": "Tipico",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "interwetten": {
+      "name": "Interwetten",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "admiral": {
+      "name": "Admiral",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betclic": {
+      "name": "Betclic",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "placard": {
+      "name": "Placard",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球"
+      ]
+    },
+    "solverde": {
+      "name": "Solverde",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "casinoportugal": {
+      "name": "Casino Portugal",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "赌场",
+        "老虎机",
+        "真人赌场"
+      ]
+    },
+    "winamax": {
+      "name": "Winamax",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "扑克"
+      ]
+    },
+    "zebet": {
+      "name": "ZEbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "pmu": {
+      "name": "PMU",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "赛马",
+        "扑克"
+      ]
+    },
+    "betsafe": {
+      "name": "Betsafe",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "kindred": {
+      "name": "Kindred",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "stoiximan": {
+      "name": "Stoiximan",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "novibet": {
+      "name": "Novibet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "fortuna": {
+      "name": "Fortuna",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "sts": {
+      "name": "STS",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "superbet": {
+      "name": "Superbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "boylesports": {
+      "name": "BoyleSports",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "betfair": {
+      "name": "Betfair",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "扑克"
+      ]
+    },
+    "tab": {
+      "name": "TAB",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "neds": {
+      "name": "Neds",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "bluebet": {
+      "name": "BlueBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "palmerbet": {
+      "name": "Palmerbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "betr": {
+      "name": "Betr",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球"
+      ]
+    },
+    "dabble": {
+      "name": "Dabble",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "梦幻体育"
+      ]
+    },
+    "topsport": {
+      "name": "TopSport",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "betright": {
+      "name": "BetRight",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马"
+      ]
+    },
+    "bet9ja": {
+      "name": "Bet9ja",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "sportybet": {
+      "name": "SportyBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "betking": {
+      "name": "BetKing",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "nairabet": {
+      "name": "NairaBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "xbet1": {
+      "name": "1xBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机",
+        "电子竞技"
+      ]
+    },
+    "msport": {
+      "name": "MSport",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "betika": {
+      "name": "Betika",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "sportpesa": {
+      "name": "SportPesa",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "odibets": {
+      "name": "Odibets",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "mozzartbet": {
+      "name": "Mozzartbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "hollywoodbets": {
+      "name": "Hollywoodbets",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赛马",
+        "赌场"
+      ]
+    },
+    "supabets": {
+      "name": "Supabets",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "sunbet": {
+      "name": "Sunbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "easybet": {
+      "name": "Easybet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "sportingbet": {
+      "name": "Sportingbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "betpawa": {
+      "name": "Betpawa",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "premierbet": {
+      "name": "Premier Bet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "betnacional": {
+      "name": "Betnacional",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机",
+        "崩盘游戏"
+      ]
+    },
+    "blaze": {
+      "name": "Blaze",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "赌场",
+        "老虎机",
+        "崩盘游戏",
+        "真人赌场"
+      ]
+    },
+    "pixbet": {
+      "name": "Pixbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "kto": {
+      "name": "KTO",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机"
+      ]
+    },
+    "estrelabet": {
+      "name": "EstrelaBet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场",
+        "老虎机",
+        "崩盘游戏"
+      ]
+    },
+    "betboom": {
+      "name": "Betboom",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "hiperbet": {
+      "name": "Hiperbet",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "lottoland": {
+      "name": "Lottoland",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "matchbook": {
+      "name": "Matchbook",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "sorteonline": {
+      "name": "SorteOnline",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    },
+    "vupi": {
+      "name": "Vupi",
+      "bonusTitle": "欢迎奖金",
+      "bonusAmount": "详情请见网站",
+      "features": [
+        "体育",
+        "滚球",
+        "赌场"
+      ]
+    }
+  },
+  "footer": {
+    "warningPhrases": [
+      "博彩可能使人上瘾，请理性游戏。"
+    ],
+    "disclaimer": "仅限18岁以上人士参与。所示奖金须遵守各平台的条款与条件。",
+    "copyright": "© {year} VIPER BET TIPS - 版权所有。高性能联盟营销落地页。"
+  },
+  "tabs": {
+    "all": "🌎 所有投注平台",
+    "southAmerica": "🌎 南美博彩平台",
+    "centralAmerica": "🌎 中美洲博彩平台",
+    "northAmerica": "🌎 北美博彩平台",
+    "europe": "🌍 欧洲博彩平台",
+    "oceania": "🌏 大洋洲博彩平台",
+    "africa": "🌍 非洲博彩平台"
+  },
+  "countries": {
+    "CO": "🇨🇴 哥伦比亚",
+    "AR": "🇦🇷 阿根廷",
+    "PE": "🇵🇪 秘鲁",
+    "allCountries": "所有国家",
+    "PA": "🇵🇦 巴拿马",
+    "US": "🇺🇸 美国",
+    "CA": "🇨🇦 加拿大",
+    "MX": "🇲🇽 墨西哥",
+    "GB": "🇬🇧 英国",
+    "DE": "🇩🇪 德国",
+    "PT": "🇵🇹 葡萄牙",
+    "FR": "🇫🇷 法国",
+    "SE": "🇸🇪 瑞典",
+    "DK": "🇩🇰 丹麦",
+    "GR": "🇬🇷 希腊",
+    "PL": "🇵🇱 波兰",
+    "IE": "🇮🇪 爱尔兰",
+    "AU": "🇦🇺 澳大利亚",
+    "NZ": "🇳🇿 新西兰",
+    "NG": "🇳🇬 尼日利亚",
+    "KE": "🇰🇪 肯尼亚",
+    "ZA": "🇿🇦 南非",
+    "GH": "🇬🇭 加纳",
+    "TZ": "🇹🇿 坦桑尼亚",
+    "UG": "🇺🇬 乌干达",
+    "ZM": "🇿🇲 赞比亚",
+    "BR": "🇧🇷 巴西博彩平台"
+  }
+}
